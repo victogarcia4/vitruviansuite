@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-art-yellow: #FFD100;
+  --color-art-cyan: #00E5FF;
+  --color-art-pink: #FF5CBE;
+  --color-art-lime: #ADFF00;
+  --color-art-orange: #FF8A00;
+  --color-art-bg: #F4F4F1;
+  
+  --shadow-art: 8px 8px 0px 0px rgba(0, 0, 0, 1);
+  --shadow-header: 8px 8px 0px 0px #FFD100;
+}
+
+@layer base {
+  body {
+    @apply bg-zinc-100 text-black;
+  }
+}
+
+.art-brutal-card {
+  @apply border-4 border-black shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] transition-all hover:translate-x-[-2px] hover:translate-y-[-2px] hover:shadow-[10px_10px_0px_0px_rgba(0,0,0,1)];
+}
+
+.art-brutal-button {
+  @apply border-2 border-black px-4 py-2 font-black uppercase text-sm shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] transition-all hover:translate-x-[-1px] hover:translate-y-[-1px] hover:shadow-[5px_5px_0px_0px_rgba(0,0,0,1)] active:translate-x-[0px] active:translate-y-[0px] active:shadow-none;
+}
