@@ -4,14 +4,16 @@
  */
 
 import { motion } from 'motion/react';
-import { 
-  GraduationCap, 
-  BrainCircuit, 
-  Stethoscope, 
-  Gamepad2, 
-  CalendarClock, 
-  FileText, 
+import {
+  GraduationCap,
+  BrainCircuit,
+  Stethoscope,
+  Gamepad2,
+  CalendarClock,
+  FileText,
   Microscope,
+  Images,
+  Briefcase,
   ExternalLink,
   Info
 } from 'lucide-react';
@@ -97,6 +99,26 @@ const tools: Tool[] = [
     category: "Lab Utility",
     span: "col-span-1 md:col-span-2",
     index: "07"
+  },
+  {
+    title: "APImages Atlas",
+    description: "A visual anatomy & physiology atlas. Browse curated imagery to reinforce structures, systems, and concepts as you study.",
+    url: "https://apimages-archive.lovable.app/",
+    icon: Images,
+    color: "bg-art-cyan",
+    category: "Visual Atlas",
+    span: "col-span-1",
+    index: "08"
+  },
+  {
+    title: "Portfolio",
+    description: "Dr. Victor Garcia Martinez's portfolio. Explore projects, teaching work, and the broader vision behind the Vitruvian Suite.",
+    url: "https://portfolio-website-victor-garcia-mar.vercel.app/",
+    icon: Briefcase,
+    color: "bg-art-yellow",
+    category: "About",
+    span: "col-span-1",
+    index: "09"
   }
 ];
 
