@@ -4,16 +4,20 @@
  */
 
 import { motion } from 'motion/react';
-import { 
-  GraduationCap, 
-  BrainCircuit, 
-  Stethoscope, 
-  Gamepad2, 
-  CalendarClock, 
-  FileText, 
+import {
+  GraduationCap,
+  BrainCircuit,
+  Stethoscope,
+  Gamepad2,
+  CalendarClock,
+  FileText,
   Microscope,
   ExternalLink,
-  Info
+  Info,
+  FlaskConical,
+  Brain,
+  BookOpen,
+  User
 } from 'lucide-react';
 
 interface Tool {
@@ -97,6 +101,46 @@ const tools: Tool[] = [
     category: "Lab Utility",
     span: "col-span-1 md:col-span-2",
     index: "07"
+  },
+  {
+    title: "BIOL 2401 Lab Dashboard",
+    description: "Central command for BIOL 2401 lab work. Track experiments, review procedures, and stay on top of every lab session.",
+    url: "https://2401-lab-dashboard.vercel.app/",
+    icon: FlaskConical,
+    color: "bg-art-cyan",
+    category: "Lab Utility",
+    span: "col-span-1",
+    index: "08"
+  },
+  {
+    title: "Nervous System Pearls",
+    description: "Bite-sized clinical pearls and mnemonics for mastering the nervous system. Quick reference designed for retention.",
+    url: "https://nervous-system-pearls.netlify.app/",
+    icon: Brain,
+    color: "bg-art-pink",
+    category: "Study Aid",
+    span: "col-span-1",
+    index: "09"
+  },
+  {
+    title: "Anatomical Model Atlas",
+    description: "A visual atlas of anatomical models for Anatomy and Physiology. Browse, identify, and study every structure with confidence.",
+    url: "https://apimages-archive.lovable.app",
+    icon: BookOpen,
+    color: "bg-art-yellow",
+    category: "Visual Reference",
+    span: "col-span-1",
+    index: "10"
+  },
+  {
+    title: "Dr. Garcia's Portfolio",
+    description: "Explore the work, projects, and academic journey of Dr. Victor Garcia Martinez behind the Vitruvian Suite.",
+    url: "https://portfolio-website-victor-garcia-mar.vercel.app/",
+    icon: User,
+    color: "bg-art-lime",
+    category: "About the Author",
+    span: "col-span-1",
+    index: "11"
   }
 ];
 
