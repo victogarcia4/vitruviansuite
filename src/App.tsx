@@ -4,14 +4,15 @@
  */
 
 import { motion } from 'motion/react';
-import { 
-  GraduationCap, 
-  BrainCircuit, 
-  Stethoscope, 
-  Gamepad2, 
-  CalendarClock, 
-  FileText, 
+import {
+  GraduationCap,
+  BrainCircuit,
+  Stethoscope,
+  Gamepad2,
+  CalendarClock,
+  FileText,
   Microscope,
+  Brain,
   ExternalLink,
   Info
 } from 'lucide-react';
@@ -97,6 +98,16 @@ const tools: Tool[] = [
     category: "Lab Utility",
     span: "col-span-1 md:col-span-2",
     index: "07"
+  },
+  {
+    title: "Nervous System Pearls",
+    description: "High-yield clinical pearls and study notes covering the nervous system. Reinforce key concepts and connect structure to function.",
+    url: "https://nervous-system-pearls.netlify.app/",
+    icon: Brain,
+    color: "bg-art-cyan",
+    category: "Study Notes",
+    span: "col-span-1 md:col-span-3",
+    index: "08"
   }
 ];
 
@@ -196,7 +207,7 @@ export default function App() {
                     </div>
                   ) : (
                     <div className="font-black text-xs uppercase tracking-widest opacity-60 group-hover:opacity-100 transition-opacity">
-                      {tool.index === '05' ? 'Focus Hard' : tool.index === '06' ? 'Get Prepared' : tool.index === '07' ? 'Start Timer' : 'Launch Resource'}
+                      {tool.index === '05' ? 'Focus Hard' : tool.index === '06' ? 'Get Prepared' : tool.index === '07' ? 'Start Timer' : tool.index === '08' ? 'Study Pearls' : 'Launch Resource'}
                     </div>
                   )}
                   
